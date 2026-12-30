@@ -181,7 +181,7 @@ function Problems() {
     gsap.utils.toArray('.col', el).forEach((c, i) => [...c.children].forEach((p) => enter(p, { delay: window.innerWidth < 900 ? 0 : i * 0.07 }, p)))
   })
   return (
-    <section ref={ref} className="wrap relative py-14 md:py-20">
+    <section ref={ref} id="problems" className="wrap relative py-14 md:py-20">
       <Heading intro="Real problems from my work, and what I did about each one.">Problems I was handed, and solved</Heading>
       <div className="cols stage3d mt-10 grid gap-4 md:mt-14 md:gap-5 min-[900px]:grid-cols-3">
         {PROBLEMS.map((col, i) => (
@@ -244,7 +244,7 @@ function Benefits() {
     gsap.utils.toArray('.skill', el).forEach((s) => enter(s, { x: -24, y: 0, rotateX: 0 }))
   })
   return (
-    <section ref={ref} className="wrap relative py-14 md:py-20">
+    <section ref={ref} id="team" className="wrap relative py-14 md:py-20">
       <Heading>What your team gets</Heading>
       <div className="mx-auto mt-10 grid max-w-[760px] gap-4 md:gap-5">
         {BENEFITS.map((b, i) => (

@@ -4,6 +4,7 @@ import DotField from './components/DotField.jsx'
 import { Footer, Nav, Reach } from './components/Shell.jsx'
 import { CASES } from './data/cases.js'
 import { ScrollTrigger, goTo } from './lib/motion.js'
+import { watchPage } from './lib/track.js'
 import CaseStudy from './pages/CaseStudy.jsx'
 import Home from './pages/Home.jsx'
 
@@ -28,6 +29,7 @@ export default function App() {
     const id = requestAnimationFrame(() => { ScrollTrigger.refresh(); if (back) goTo(back, true); else if (hash && document.getElementById(hash.slice(1))) goTo(hash, true) })
     return () => { cancelAnimationFrame(id); window.removeEventListener('scroll', save) }
   }, [pathname, hash])
+  useEffect(() => watchPage(pathname), [pathname])
   return (
     <>
       <DotField />
