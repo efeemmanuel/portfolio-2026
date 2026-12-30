@@ -18,6 +18,7 @@
   .h-hero { @apply font-head font-semibold tracking-[-0.04em]; font-size: clamp(2.6rem, min(7.4vw, 9.6vh), 5.3rem); line-height: 1.02; }
   .h-section { @apply font-head font-semibold tracking-[-0.03em]; font-size: clamp(1.95rem, 4vw, 3rem); line-height: 1.1; }
   .card { @apply rounded-2xl border border-line bg-white shadow-card; }
+  .process-title { @apply wide:font-sans wide:text-lg wide:font-normal wide:tracking-normal wide:text-soft; }
   .chip { @apply inline-flex items-center rounded-full bg-[#f3f3f4] px-3 py-1 text-[13px] leading-5 text-ink; }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-[15px] font-medium leading-5 transition-transform duration-200 active:scale-[0.97]; }
   .btn-dark { @apply btn text-white; background: linear-gradient(#333336, #0f0f10); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 8px 20px -8px rgb(15 15 16 / 0.5); }
@@ -52,17 +53,19 @@ html.lenis, html.lenis body { height: auto; }
 /*
  * Scroll scenes. Without .motion (reduced motion) every scene is a plain, readable page.
  * With it, a scene is a tall track and its stage stays on screen while the scroll plays it.
+ * Only the opening does this on every screen; the others use the `wide:` variant.
  */
 .stage3d { perspective: 1500px; }
 .stage3d .layer, .preserve { transform-style: preserve-3d; }
 
-.motion .track-hero { height: 260vh; }
-.motion .track-atlas { height: 420vh; }
-.motion .track-process { height: 520vh; }
-.motion .track-reader { height: 260vh; }
+.motion .track-hero { height: 155vh; }
+@media (min-width: 1024px) { .motion .track-hero { height: 190vh; } }
 .motion .stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
 .motion .stack > * { grid-area: 1 / 1; }
 .stack { display: grid; }
+
+/* The opening ends on a few centred lines; the next section moves up into the space under them. */
+@media (min-height: 600px) { .motion .track-hero + section { margin-top: -19vh; } }
 
 /* Short screens: the title matters more than the mark. */
 @media (max-height: 800px) { .first > .late { display: none; } }

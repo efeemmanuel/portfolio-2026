@@ -18,10 +18,10 @@ export const ATLAS_STEPS = [
 ]
 
 export const PROJECTS = [
-  { name: 'ReferChain', kind: 'Healthcare', image: '/images/referchain.webp', text: 'Replaces paper hospital referrals in Nigeria with one patient record that follows the patient to every facility.', tags: ['Django', 'React', 'PostgreSQL'], to: '/projects/referchain', live: 'https://referchain-frontend.vercel.app/' },
-  { name: 'SyncFlow', kind: 'Team operations', image: '/images/syncflow.webp', text: 'Gives a growing company one place for its teams, projects and tasks, with each role seeing only what it should.', tags: ['FastAPI', 'React', 'Redis'], to: '/projects/syncflow', live: 'https://syncflow-frontend-iota.vercel.app/' },
-  { name: 'Olorimarket', kind: 'E-commerce', image: '/images/olorimarket.webp', text: 'An online store for Adire and Ankara, from product listing to Paystack checkout. Built at Grapevine Innovate.', tags: ['Laravel', 'Paystack'], live: 'https://olorimarket.com/' },
-  { name: 'Greencrest', kind: 'Real estate', image: '/images/greencrest.webp', text: 'A property developer’s website, built to present its homes in Abuja to buyers.', tags: ['React', 'Tailwind CSS'], live: 'https://greencrestproperty.com/' },
+  { name: 'ReferChain', kind: 'Healthcare', image: '/images/referchain.webp', size: [1600, 771], text: 'Replaces paper hospital referrals in Nigeria with one patient record that follows the patient to every facility.', tags: ['Django', 'React', 'PostgreSQL'], to: '/projects/referchain', live: 'https://referchain-frontend.vercel.app/' },
+  { name: 'SyncFlow', kind: 'Team operations', image: '/images/syncflow.webp', size: [1600, 805], text: 'Gives a growing company one place for its teams, projects and tasks, with each role seeing only what it should.', tags: ['FastAPI', 'React', 'Redis'], to: '/projects/syncflow', live: 'https://syncflow-frontend-iota.vercel.app/' },
+  { name: 'Olorimarket', kind: 'E-commerce', image: '/images/olorimarket.webp', size: [1400, 713], text: 'An online store for Adire and Ankara, from product listing to Paystack checkout. Built at Grapevine Innovate.', tags: ['Laravel', 'Paystack'], live: 'https://olorimarket.com/' },
+  { name: 'Greencrest', kind: 'Real estate', image: '/images/greencrest.webp', size: [1400, 723], text: 'A property developer’s website, built to present its homes in Abuja to buyers.', tags: ['React', 'Tailwind CSS'], live: 'https://greencrestproperty.com/' },
 ]
 
 export const EXPERIENCE = [

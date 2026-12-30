@@ -1,7 +1,7 @@
 import { ArrowRight as RightI, ArrowUpRight as OutI, Mail as MailI } from 'lucide-react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa6'
 import { useRef } from 'react'
-import { MOTION, gsap, useScene } from '../lib/motion.js'
+import { MOTION, enter, useScene } from '../lib/motion.js'
 
 export const Mail = () => <MailI size={18} strokeWidth={1.8} aria-hidden />
 export const ArrowRight = () => <RightI size={17} aria-hidden />
@@ -22,12 +22,12 @@ export const Out = ({ href, children, className = '' }) => (
 /** A section title that tips up from flat as it enters. */
 export function Heading({ children, intro, center = true }) {
   const ref = useScene((el) => {
-    gsap.from(el.children, { rotateX: -55, y: 70, z: -120, opacity: 0, transformOrigin: '50% 100%', stagger: 0.12, ease: 'none', scrollTrigger: { trigger: el, start: 'top 95%', end: 'top 55%', scrub: 0.6 } })
+    enter(el.children, { rotateX: -40, transformOrigin: '50% 100%', stagger: 0.08 }, el)
   })
   return (
     <div ref={ref} className={`stage3d ${center ? 'mx-auto max-w-[720px] text-center' : 'max-w-[640px]'}`}>
       <h2 className="h-section">{children}</h2>
-      {intro && <p className={`mt-4 max-w-[540px] text-soft ${center ? 'mx-auto' : ''}`}>{intro}</p>}
+      {intro && <p className={`mt-3 max-w-[540px] text-soft ${center ? 'mx-auto' : ''}`}>{intro}</p>}
     </div>
   )
 }

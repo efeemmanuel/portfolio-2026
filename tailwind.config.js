@@ -14,5 +14,5 @@ export default {
       },
     },
   },
-  plugins: [],
+  plugins: [({ addVariant }) => addVariant('wide', '@media (min-width: 1024px) and (min-height: 600px) { .motion & }')],
 }
