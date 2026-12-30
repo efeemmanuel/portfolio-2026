@@ -1,8 +1,8 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Check, CircleDot, GraduationCap } from 'lucide-react'
-import { ArrowRight, GithubIcon, Heading, LinkedinIcon, Mail, Mark, Out, Tile, Tilt } from '../components/ui.jsx'
-import { ATLAS_STEPS, BENEFITS, EXPERIENCE, FLOATERS, GITHUB, LINKEDIN, MAILTO, PROBLEMS, PROCESS, PROJECTS, RESUME, SKILLS, STATEMENT } from '../data/content.js'
+import { ArrowRight, GithubIcon, Heading, Mail, Mark, Out, Tile, Tilt } from '../components/ui.jsx'
+import { ATLAS_STEPS, BENEFITS, EXPERIENCE, FLOATERS, GITHUB, MAILTO, PROBLEMS, PROCESS, PROJECTS, RESUME, SKILLS, STATEMENT } from '../data/content.js'
 import { STEPS, field, shapeAt } from '../lib/field.js'
 import { ScrollTrigger, WIDE, enter, gsap, useScene } from '../lib/motion.js'
 
@@ -47,7 +47,7 @@ function Hero() {
           </h1>
           <div className="mt-8 grid gap-6 sm:grid-cols-[1fr_minmax(0,380px)] sm:gap-12">
             <div className="late flex gap-3">
-              {[[GITHUB, 'GitHub', <GithubIcon key="g" />], [LINKEDIN, 'LinkedIn', <LinkedinIcon key="l" />], [MAILTO, 'Email', <Mail key="m" />]].map(([href, label, icon]) => (
+              {[[GITHUB, 'GitHub', <GithubIcon key="g" />], [MAILTO, 'Email', <Mail key="m" />]].map(([href, label, icon]) => (
                 <a key={label} href={href} aria-label={label} target={href.startsWith('http') ? '_blank' : undefined} rel="noreferrer" className="card grid h-11 w-11 place-items-center !rounded-full transition-transform hover:-translate-y-1">{icon}</a>
               ))}
             </div>

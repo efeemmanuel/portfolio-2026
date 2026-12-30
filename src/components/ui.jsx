@@ -1,5 +1,5 @@
 import { ArrowRight as RightI, ArrowUpRight as OutI, Mail as MailI } from 'lucide-react'
-import { FaGithub, FaLinkedinIn } from 'react-icons/fa6'
+import { FaGithub } from 'react-icons/fa6'
 import { useRef } from 'react'
 import { MOTION, enter, useScene } from '../lib/motion.js'
 
@@ -9,7 +9,6 @@ export const ArrowOut = () => <OutI size={16} aria-hidden />
 /** An icon on a small raised tile. */
 export const Tile = ({ icon: Icon, go = false, className = '' }) => <span className={`${go ? 'tile-go' : 'tile'} ${className}`} aria-hidden="true"><Icon size={20} strokeWidth={1.75} /></span>
 export const GithubIcon = () => <FaGithub size={19} aria-hidden />
-export const LinkedinIcon = () => <FaLinkedinIn size={18} aria-hidden />
 
 export const Mark = ({ size = 'h-9 w-9 text-lg rounded-[10px]' }) => (
   <span className={`grid shrink-0 place-items-center bg-ink font-head font-bold text-white ${size}`} aria-hidden="true">E</span>

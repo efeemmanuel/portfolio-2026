@@ -5,7 +5,6 @@ import { SiClaude, SiDjango, SiDocker, SiFastapi, SiGithubactions, SiJavascript,
 export const EMAIL = 'efeemmanuel2030@gmail.com'
 export const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent('A role at our company')}`
 export const GITHUB = 'https://github.com/efeemmanuel'
-export const LINKEDIN = 'https://www.linkedin.com/in/efeemmanuel'
 export const RESUME = '/Efe_Emmanuel_Obaro_Resume.pdf'
 
 export const STATEMENT =

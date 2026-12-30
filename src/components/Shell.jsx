@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { EMAIL, GITHUB, LINKEDIN, MAILTO, RESUME } from '../data/content.js'
+import { EMAIL, GITHUB, MAILTO, RESUME } from '../data/content.js'
 import { goTo } from '../lib/motion.js'
 import { ArrowLeft } from 'lucide-react'
 import { Mail, Mark } from './ui.jsx'
@@ -69,7 +69,7 @@ export const Footer = () => (
   <footer className="relative border-t border-line bg-page">
     <div className="wrap flex flex-col gap-3 py-8 text-[15px] text-soft sm:flex-row sm:items-center sm:justify-between">
       <span>Efe Emmanuel Obaro, Lagos, Nigeria (UTC+1)</span>
-      <span className="flex flex-wrap gap-x-5 gap-y-2"><a className="link" href={`mailto:${EMAIL}`}>{EMAIL}</a><a className="link" href={GITHUB}>GitHub</a><a className="link" href={LINKEDIN}>LinkedIn</a></span>
+      <span className="flex flex-wrap gap-x-5 gap-y-2"><a className="link" href={`mailto:${EMAIL}`}>{EMAIL}</a><a className="link" href={GITHUB}>GitHub</a></span>
     </div>
   </footer>
 )
