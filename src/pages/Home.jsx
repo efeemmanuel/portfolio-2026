@@ -1,10 +1,10 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Check, CircleDot, GraduationCap } from 'lucide-react'
-import { ArrowDown, ArrowRight, GithubIcon, Heading, LinkedinIcon, Mail, Mark, Out, Tile, Tilt } from '../components/ui.jsx'
+import { ArrowRight, GithubIcon, Heading, LinkedinIcon, Mail, Mark, Out, Tile, Tilt } from '../components/ui.jsx'
 import { ATLAS_STEPS, BENEFITS, EXPERIENCE, FLOATERS, GITHUB, LINKEDIN, MAILTO, PROBLEMS, PROCESS, PROJECTS, RESUME, SKILLS, STATEMENT } from '../data/content.js'
 import { STEPS, field, shapeAt } from '../lib/field.js'
-import { MOTION, ScrollTrigger, goTo, gsap, useScene } from '../lib/motion.js'
+import { MOTION, ScrollTrigger, gsap, useScene } from '../lib/motion.js'
 
 const Floaters = () => (
   <div className="preserve pointer-events-none absolute inset-0 hidden min-[1200px]:block">
@@ -53,7 +53,6 @@ function Hero() {
             </div>
             <div className="late"><div data-calm>
               <p className="text-soft">I’m Efe Emmanuel Obaro, a fullstack software engineer in Lagos, Nigeria. In four years I have built software for banks, electric bikes, logistics and healthcare. I’m looking for my next role with a company or startup abroad, working remotely.</p>
-              <button onClick={() => goTo('#projects')} className="mt-5 inline-flex items-center gap-2 font-medium">See what I’ve built <ArrowDown /></button>
             </div></div>
           </div>
         </div>

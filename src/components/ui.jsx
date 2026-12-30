@@ -1,10 +1,9 @@
-import { ArrowDown as DownI, ArrowRight as RightI, ArrowUpRight as OutI, Mail as MailI } from 'lucide-react'
+import { ArrowRight as RightI, ArrowUpRight as OutI, Mail as MailI } from 'lucide-react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa6'
 import { useRef } from 'react'
 import { MOTION, gsap, useScene } from '../lib/motion.js'
 
 export const Mail = () => <MailI size={18} strokeWidth={1.8} aria-hidden />
-export const ArrowDown = () => <DownI size={17} aria-hidden />
 export const ArrowRight = () => <RightI size={17} aria-hidden />
 export const ArrowOut = () => <OutI size={16} aria-hidden />
 /** An icon on a small raised tile. */
